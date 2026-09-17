@@ -1,16 +1,18 @@
-## Hi there 👋
+# Amir Abbas Torkashvand
 
-<!--
-**amirabbastorkashvand/amirabbastorkashvand** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI Specialist | Data Scientist | Web Developer
 
-Here are some ideas to get you started:
+## 🚀 About Me
+Passionate AI & Data Science professional with a strong background in web technologies. I specialize in building intelligent solutions and functional, user-friendly websites. Currently open to remote opportunities and collaborations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+- **Artificial Intelligence:** Deep Learning, Machine Learning, Data Science, Python.
+- **Web Development:** Web Design, HTML5, JavaScript.
+- **Strategy & Marketing:** SEO (Search Engine Optimization).
+
+## 🏆 Achievements
+🥈 **IFIA Silver Medal**
+Silver Medalist in the IFIA Ideas Competition.
+
+## 🌐 Affiliations
+- Member of the International Federation of Inventors' Associations (IFIA).
