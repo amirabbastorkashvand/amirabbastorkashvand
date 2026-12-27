@@ -24,6 +24,11 @@ A growing collection of practical deep learning implementations, including:
 
 ---
 
+### GPU Computing & Persian NLP
+- **[GPU Computing and Persian NLP](https://github.com/amirabbastorkashvand/nlp-llm-projects/blob/main/gpu_computing_and_persian_nlp.ipynb)** — Independently implemented notebook covering CUDA/PyTorch performance benchmarking, mixed precision, Persian text normalization, BOW, TF-IDF, word and character n-grams, and a Logistic Regression sentiment experiment on a small synthetic dataset.
+
+**[View the NLP & LLM Projects repository](https://github.com/amirabbastorkashvand/nlp-llm-projects)**
+
 ## Technical Skills
 
 | Area | Technologies and Topics |
