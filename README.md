@@ -40,10 +40,10 @@ My technical interests include machine learning, deep learning, data analysis, n
 Islamic Azad University, Karaj Branch  
 Currently in the 3rd semester
 
-## Achievements
+## Awards & Memberships
 
-- IFIA Silver Medal — listed in my existing profile.  
-- Member of the International Federation of Inventors' Associations (IFIA).
+- **Silver Medal** — Innovation and Patent Competition.
+- **Member** — International Federation of Inventors' Associations (IFIA), Switzerland.
 
 ## Languages
 
