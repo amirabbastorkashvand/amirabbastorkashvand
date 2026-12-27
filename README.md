@@ -24,7 +24,9 @@ A growing collection of practical deep learning implementations, including:
 
 ---
 
-### GPU Computing & Persian NLP
+### NLP, LLMs & GPU Computing
+
+- **[Persian Sentiment Analysis with LSTM and TF-IDF](https://github.com/amirabbastorkashvand/nlp-llm-projects/blob/main/persian_sentiment_analysis_lstm_tfidf.ipynb)** — Independently implemented end-to-end Persian sentiment classification project comparing a TF-IDF + Logistic Regression baseline with a bidirectional PyTorch LSTM. Recorded results: 97.3% test accuracy and 0.971 macro F1 for the LSTM, versus 92.8% and 0.922 for the baseline. Includes text normalization, stratified splitting, model training, evaluation, error analysis, inference, and saved model artifacts. **Dataset note:** comments are synthetic and template-generated, not real Digikala reviews.
 - **[GPU Computing and Persian NLP](https://github.com/amirabbastorkashvand/nlp-llm-projects/blob/main/gpu_computing_and_persian_nlp.ipynb)** — Independently implemented notebook covering CUDA/PyTorch performance benchmarking, mixed precision, Persian text normalization, BOW, TF-IDF, word and character n-grams, and a Logistic Regression sentiment experiment on a small synthetic dataset.
 
 **[View the NLP & LLM Projects repository](https://github.com/amirabbastorkashvand/nlp-llm-projects)**
