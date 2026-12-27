@@ -1,18 +1,59 @@
-# Amir Abbas Torkashvand
+# Abbas Torkashvand
 
-AI Specialist | Data Scientist | Web Developer
+### Junior AI / Machine Learning Engineer
 
-## 🚀 About Me
-Passionate AI & Data Science professional with a strong background in web technologies. I specialize in building intelligent solutions and functional, user-friendly websites. Currently open to remote opportunities and collaborations.
+**Python Developer | Deep Learning | NLP | Computer Vision | Large Language Models**
 
-## 🛠 Tech Stack
-- **Artificial Intelligence:** Deep Learning, Machine Learning, Data Science, Python.
-- **Web Development:** Web Design, HTML5, JavaScript.
-- **Strategy & Marketing:** SEO (Search Engine Optimization).
+Computer Engineering student at Islamic Azad University, Karaj Branch, interested in building practical AI systems and developing software with Python.
 
-## 🏆 Achievements
-🥈 **IFIA Silver Medal**
-Silver Medalist in the IFIA Ideas Competition.
+My technical interests include machine learning, deep learning, data analysis, natural language processing, computer vision, and transformer-based language models. I work with PyTorch and TensorFlow for model training and evaluation and continue to strengthen my skills through academic and personal projects.
 
-## 🌐 Affiliations
+---
+
+## Technical Skills
+
+| Area | Technologies and Topics |
+|---|---|
+| Programming | Python, C, C++, JavaScript |
+| Data Analysis | NumPy, Pandas, Data Visualization |
+| Databases | SQL |
+| Machine Learning | Classical ML Algorithms, Model Evaluation |
+| Deep Learning | Neural Networks, RNN, LSTM, GAN |
+| Frameworks | PyTorch, TensorFlow |
+| NLP & LLMs | NLP, Hugging Face Transformers, LLMs, Embeddings, GPT, BERT, LLaMA |
+| Computer Vision | Computer Vision Fundamentals |
+| Tools | Docker, Trello, GPU Computing Fundamentals |
+| Web | HTML, CSS, JavaScript, WordPress, SEO |
+
+## Areas of Interest
+
+- Machine Learning Engineering
+- Deep Learning
+- Natural Language Processing (NLP)
+- Large Language Models (LLMs)
+- Computer Vision
+- Python Software Development
+
+## Education
+
+**B.Sc. Student in Computer Engineering**  
+Islamic Azad University, Karaj Branch  
+Currently in the 3rd semester
+
+## Achievements
+
+- IFIA Silver Medal — listed in my existing profile.  
 - Member of the International Federation of Inventors' Associations (IFIA).
+
+## Languages
+
+- Persian — Native
+- English — Advanced
+
+## Connect
+
+- GitHub: [@amirabbastorkashvand](https://github.com/amirabbastorkashvand)
+
+---
+
+*Currently focused on strengthening my AI/ML portfolio through practical projects and continuous learning.*
