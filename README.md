@@ -17,6 +17,7 @@ My technical interests include machine learning, deep learning, data analysis, n
 A growing collection of practical deep learning implementations, including:
 
 - **[Handwritten Digit Classification with ANN and CNN](https://github.com/amirabbastorkashvand/deep-learning-projects/blob/main/mnist_digit_classification_ann_cnn.ipynb)** — Independently implemented MNIST classification project comparing an ANN (97.37% test accuracy) and a CNN (99.05% test accuracy). Includes evaluation metrics, confusion matrix, error analysis, and a saved model checkpoint.
+- **[Fashion-MNIST Image Generation using DCGAN](https://github.com/amirabbastorkashvand/deep-learning-projects/blob/main/Fashion-MNIST%20Image%20Generation%20using%20DCGAN.ipynb)** — DCGAN implementation trained for 25 epochs to generate 28×28 grayscale Fashion-MNIST-style images. Includes latent-space interpolation, generated-sample inspection, nearest-neighbor comparisons, and a saved Generator checkpoint.
 - **[PyTorch Fundamentals and Linear Regression](https://github.com/amirabbastorkashvand/deep-learning-projects/blob/main/pytorch_fundamentals_linear_regression.ipynb)** — Instructor-guided practical notebook covering tensors, autograd, gradient descent, datasets, DataLoaders, model training, and checkpoint handling.
 
 **[View the Deep Learning Projects repository](https://github.com/amirabbastorkashvand/deep-learning-projects)**
