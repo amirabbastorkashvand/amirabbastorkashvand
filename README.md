@@ -42,8 +42,9 @@ Currently in the 3rd semester
 
 ## Awards & Memberships
 
-- **Silver Medal** — Innovation and Patent Competition.
-- **Member** — International Federation of Inventors' Associations (IFIA), Switzerland.
+- **Silver Medal** — *The 6th International Invention and Innovation Competition for IFIA Inv Title Holders*, Geneva, Switzerland, 3–5 July 2026.
+- **Awarded Invention:** *Intelligent Catalytic Refining System for Heavy Oil to High-Quality Low-Sulfur Gasoline*.
+- **IFIA Inv Member** — International Federation of Inventors' Associations (IFIA). Membership certificate verification number: `IR2026MAY2858AXT`.
 
 ## Languages
 
