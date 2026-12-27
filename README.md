@@ -1,144 +1,73 @@
-# Deep Learning Projects
+# Abbas Torkashvand
 
-A collection of hands-on learning exercises and projects focused on deep learning, primarily using **Python**, **PyTorch**, and **TensorFlow**.
+### Junior AI / Machine Learning Engineer
 
-This repository documents my learning progress through practical implementations, experiments, and model-building exercises.
+**Python Developer | Deep Learning | NLP | Computer Vision | Large Language Models**
 
-## Projects
+Computer Engineering student at Islamic Azad University, Karaj Branch, interested in building practical AI systems and developing software with Python.
 
-### 1. PyTorch Fundamentals and Linear Regression
-
-**Notebook:** [`pytorch_fundamentals_linear_regression.ipynb`](./pytorch_fundamentals_linear_regression.ipynb)
-
-An instructor-guided, hands-on learning notebook covering the foundations of PyTorch and a practical Linear Regression implementation.
-
-I typed and executed the code myself while learning the concepts through guided explanations and practical exercises. The notebook was run from beginning to end on my machine without errors.
-
-#### Topics covered
-
-- Creating and working with PyTorch tensors
-- Tensor dimensions, data types, and mathematical operations
-- Reshaping, broadcasting, and working with NumPy
-- Automatic differentiation with Autograd
-- Gradients, gradient descent, and learning rates
-- Neural network building blocks and activation functions
-- Working with datasets and data loaders
-- Defining models with `torch.nn.Module`
-- Training and evaluating a Linear Regression model
-- Comparing optimization approaches, including SGD and Adam
-- Saving and loading model parameters and checkpoints
-
-#### Technologies and tools
-
-- Python
-- PyTorch
-- NumPy
-- Matplotlib
-- Jupyter Notebook
+My technical interests include machine learning, deep learning, data analysis, natural language processing, computer vision, and transformer-based language models. I work with PyTorch and TensorFlow for model training and evaluation and continue to strengthen my skills through academic and personal projects.
 
 ---
 
-### 2. Handwritten Digit Classification with ANN and CNN
+## Featured Projects
 
-**Notebook:** [`mnist_digit_classification_ann_cnn.ipynb`](./mnist_digit_classification_ann_cnn.ipynb)
+### Deep Learning & PyTorch
 
-A hands-on image classification project using the MNIST handwritten digit dataset. I independently implemented and ran the project, training and comparing a fully connected Artificial Neural Network (ANN) and a Convolutional Neural Network (CNN).
+A growing collection of practical deep learning implementations, including:
 
-#### Dataset and methodology
+- **[Handwritten Digit Classification with ANN and CNN](https://github.com/amirabbastorkashvand/deep-learning-projects/blob/main/mnist_digit_classification_ann_cnn.ipynb)** — Independently implemented MNIST classification project comparing an ANN (97.37% test accuracy) and a CNN (99.05% test accuracy). Includes evaluation metrics, confusion matrix, error analysis, and a saved model checkpoint.
+- **[PyTorch Fundamentals and Linear Regression](https://github.com/amirabbastorkashvand/deep-learning-projects/blob/main/pytorch_fundamentals_linear_regression.ipynb)** — Instructor-guided practical notebook covering tensors, autograd, gradient descent, datasets, DataLoaders, model training, and checkpoint handling.
 
-- MNIST dataset: 60,000 training images and 10,000 test images
-- Training/validation split: 50,000 training and 10,000 validation samples
-- Normalization based on the training data
-- Mini-batch loading with PyTorch DataLoader
-- Adam optimizer and validation-loss-based best checkpoint selection
-- Final test evaluation after training
-
-#### Models and results
-
-| Model | Architecture | Validation accuracy | Test accuracy | Parameters |
-|---|---|---:|---:|---:|
-| ANN | Flatten + Linear (128) + ReLU + Linear (10) | 97.27% | 97.37% | 101,770 |
-| CNN | Two convolutional blocks with pooling + fully connected classifier | 98.93% | 99.05% | 206,922 |
-
-The CNN correctly classified 9,905 of the 10,000 test images (99.05%). The notebook also evaluates class-wise precision and recall, builds a confusion matrix, and inspects high-confidence misclassifications.
-
-#### Additional implementation details
-
-- Saved and reloaded the trained CNN state dictionary.
-- Implemented prediction for 28×28 input images.
-- Tested inference on a sample test image.
-- Included a random-noise experiment to illustrate that a classifier's softmax score should not be interpreted as reliable confidence on out-of-distribution inputs.
-
-**Model checkpoint:** [`mnist_cnn.pth`](./mnist_cnn.pth) (add this file to the repository to enable standalone checkpoint loading).
-
-#### Technologies and tools
-
-- Python
-- PyTorch
-- Torchvision
-- NumPy
-- Matplotlib
-- scikit-learn
-- Jupyter Notebook
-
-#### How to run
-
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/amirabbastorkashvand/deep-learning-projects.git
-   cd deep-learning-projects
-   ```
-
-2. Create and activate a virtual environment (recommended).
-
-   **Windows (PowerShell):**
-   ```powershell
-   python -m venv .venv
-   .venv\Scripts\Activate.ps1
-   ```
-
-   **macOS / Linux:**
-   ```bash
-   python3 -m venv .venv
-   source .venv/bin/activate
-   ```
-
-3. Install the dependencies:
-   ```bash
-   python -m pip install jupyter numpy matplotlib scikit-learn
-   ```
-
-4. Install PyTorch and Torchvision for your operating system and hardware using the [official PyTorch installation guide](https://pytorch.org/get-started/locally/).
-
-5. Start Jupyter:
-   ```bash
-   jupyter notebook
-   ```
-
-6. Open the relevant notebook and run its cells. The MNIST dataset is downloaded automatically by Torchvision if it is not already present.
-
-> **Note:** The custom `my_digit.png` inference example is optional and requires you to provide that image. The noise experiment is illustrative only; the model is trained for handwritten MNIST digits, not arbitrary noise or other out-of-distribution inputs.
-
-> **Project context:** The first project is an instructor-guided learning exercise. The MNIST classification project was independently implemented by me.
-
-## Repository structure
-
-```text
-deep-learning-projects/
-├── README.md
-├── pytorch_fundamentals_linear_regression.ipynb
-├── mnist_digit_classification_ann_cnn.ipynb
-└── mnist_cnn.pth
-```
-
-## Learning goals
-
-- Build a practical understanding of PyTorch fundamentals.
-- Understand how gradients and automatic differentiation support model training.
-- Implement and compare neural network architectures for image classification.
-- Practice training, validating, evaluating, saving, and loading deep learning models.
-- Continue developing hands-on deep learning skills through practical projects.
+**[View the Deep Learning Projects repository](https://github.com/amirabbastorkashvand/deep-learning-projects)**
 
 ---
 
-More projects and experiments will be added as I continue learning.
+## Technical Skills
+
+| Area | Technologies and Topics |
+|---|---|
+| Programming | Python, C, C++, JavaScript |
+| Data Analysis | NumPy, Pandas, Data Visualization |
+| Databases | SQL |
+| Machine Learning | Classical ML Algorithms, Model Evaluation |
+| Deep Learning | Neural Networks, RNN, LSTM, GAN |
+| Frameworks | PyTorch, TensorFlow |
+| NLP & LLMs | NLP, Hugging Face Transformers, LLMs, Embeddings, GPT, BERT, LLaMA |
+| Computer Vision | Computer Vision Fundamentals |
+| Tools | Docker, Trello, GPU Computing Fundamentals |
+| Web | HTML, CSS, JavaScript, WordPress, SEO |
+
+## Areas of Interest
+
+- Machine Learning Engineering
+- Deep Learning
+- Natural Language Processing (NLP)
+- Large Language Models (LLMs)
+- Computer Vision
+- Python Software Development
+
+## Education
+
+**B.Sc. Student in Computer Engineering**  
+Islamic Azad University, Karaj Branch  
+Currently in the 3rd semester
+
+## Awards & Memberships
+
+- **Silver Medal** — *The 6th International Invention and Innovation Competition for IFIA Inv Title Holders*, Geneva, Switzerland, 3–5 July 2026. ([View certificate](ifia-silver-medal-2026.webp.jpg))
+- **Awarded Invention:** *Intelligent Catalytic Refining System for Heavy Oil to High-Quality Low-Sulfur Gasoline*.
+- **IFIA Inv Member** — International Federation of Inventors' Associations (IFIA). Membership certificate verification number: `IR2026MAY2858AXT`. ([View membership certificate](ifia-inv-membership.webp.jpg))
+
+## Languages
+
+- Persian — Native
+- English — Advanced
+
+## Connect
+
+- GitHub: [@amirabbastorkashvand](https://github.com/amirabbastorkashvand)
+
+---
+
+*Currently focused on strengthening my AI/ML portfolio through practical projects and continuous learning.*
