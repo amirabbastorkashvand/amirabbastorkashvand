@@ -39,6 +39,16 @@ A growing collection of practical deep learning implementations, including:
 
 **[View the Machine Learning Projects repository](https://github.com/amirabbastorkashvand/machine-learning-projects)**
 
+
+---
+
+### Front-End Web Development
+
+- **[Serviceran Website](https://github.com/amirabbastorkashvand/serviceran-website)** — Independently designed and developed a live, multi-page business website using HTML5, CSS3, and JavaScript. Includes dedicated appliance repair service pages, responsive layouts, mobile navigation, and contact and service-area pages.
+
+**[Visit the live website](https://serviceran.com) · [View source code](https://github.com/amirabbastorkashvand/serviceran-website)**
+
+
 ## Technical Skills
 
 | Area | Technologies and Topics |
