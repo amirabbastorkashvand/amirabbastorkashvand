@@ -31,6 +31,14 @@ A growing collection of practical deep learning implementations, including:
 
 **[View the NLP & LLM Projects repository](https://github.com/amirabbastorkashvand/nlp-llm-projects)**
 
+---
+
+### Machine Learning
+
+- **[Breast Cancer Classification](https://github.com/amirabbastorkashvand/machine-learning-projects/blob/main/advanced_breast_cancer_classification.ipynb)** — A scikit-learn classification project using Logistic Regression and Random Forest. Includes stratified train/test splitting, 5-fold cross-validation, confusion matrix, classification report, accuracy, and ROC-AUC evaluation. On the recorded run, Logistic Regression achieved 68.27% accuracy and 0.766 ROC-AUC; Random Forest achieved 65.38% and 0.699. **Dataset note:** the repository includes a cleaned CSV dataset. This is an educational experiment, not a medical diagnostic tool.
+
+**[View the Machine Learning Projects repository](https://github.com/amirabbastorkashvand/machine-learning-projects)**
+
 ## Technical Skills
 
 | Area | Technologies and Topics |
